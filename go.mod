@@ -1,6 +1,6 @@
 module github.com/baileywjohnson/darkreel-cli
 
-go 1.26.11
+go 1.26.12
 
 require (
 	golang.org/x/crypto v0.59.0
